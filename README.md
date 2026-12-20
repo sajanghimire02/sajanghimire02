@@ -8,7 +8,7 @@
 
 I'm a QA learner testing real applications and documenting everything I find. I manually tested a full e-commerce store across 10 modules and found 17 bugs.
 
-📫 sajanghimirebca1@gmail.com  
+📫 thanks.com  
 📍 GitHub: [sajanghimire02](https://github.com/sajanghimire02)  
 🌐 Portfolio: [Not Yet ---)
 
